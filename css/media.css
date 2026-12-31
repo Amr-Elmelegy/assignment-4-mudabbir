@@ -1,0 +1,158 @@
+/* SCREEN ON TABLET */
+
+@media (max-width: 992px) {
+  .bar {
+    width: 75px;
+  }
+
+  .main-content {
+    margin-right: 75px;
+  }
+
+  .txt-md {
+    display: none;
+  }
+
+  .sidebar .bar .icon-box {
+    margin-left: 0px;
+  }
+
+  .sidebar .bar .main-page {
+    margin-right: 0px;
+  }
+
+  .sidebar .bar .quieckly {
+    margin-right: 0px;
+    justify-content: center;
+  }
+
+  .main-content {
+    grid-template-columns: repeat(12, 1fr);
+    grid-template-areas:
+      "h h h h h h h h h h h h"
+      "acc acc acc acc inc inc inc inc exp exp exp exp"
+      "acc acc acc acc inc inc inc inc exp exp exp exp"
+      "acc acc acc acc inc inc inc inc exp exp exp exp"
+      "act act act act act act an an an an an an"
+      "act act act act act act an an an an an an"
+      "act act act act act act an an an an an an"
+      "t t t t t t t t t t t t"
+      "t t t t t t t t t t t t"
+      "t t t t t t t t t t t t"
+      "t t t t t t t t t t t t"
+      "t t t t t t t t t t t t"
+      "t t t t t t t t t t t t"
+      "t t t t t t t t t t t t"
+      "t t t t t t t t t t t t"
+      "inv inv inv inv inv inv as as as as as as"
+      "inv inv inv inv inv inv as as as as as as"
+      "inv inv inv inv inv inv as as as as as as"
+      "inv inv inv inv inv inv as as as as as as"
+      "inv inv inv inv inv inv as as as as as as"
+      "b b b b b b pm pm pm pm pm pm"
+      "b b b b b b pm pm pm pm pm pm"
+      "b b b b b b pm pm pm pm pm pm"
+      "b b b b b b pm pm pm pm pm pm"
+      "b b b b b b pm pm pm pm pm pm"
+      "b b b b b b pm pm pm pm pm pm"
+      "b b b b b b pm pm pm pm pm pm"
+      "b b b b b b pm pm pm pm pm pm";
+  }
+
+  .card .span3-md {
+    font-size: 25px;
+    font-weight: 700;
+  }
+
+  .analysis .charts .chart .span-26 {
+    font-size: 14px;
+  }
+
+  .account-summary .item .left span {
+    font-size: 16px;
+    font-weight: 700;
+  }
+
+  .payment-methods {
+    padding: 20px;
+  }
+
+  .visa-container {
+    width: 290px;
+  }
+}
+
+/* SCREEN ON MOBILE */
+
+@media (max-width: 576px) {
+  .bar {
+    display: none;
+  }
+
+  .main-content {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "h"
+      "acc"
+      "inc"
+      "exp"
+      "act"
+      "t"
+      "inv"
+      "b"
+      "an"
+      "as"
+      "pm";
+    margin-right: 0px;
+  }
+
+  .card {
+    width: 350px;
+  }
+
+  .txt {
+    display: none;
+  }
+
+  .header {
+    display: block;
+  }
+
+  .header .premium-account {
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .header .premium-account .quieckly {
+    display: block;
+    padding: 5px;
+  }
+
+  .span-1 {
+    display: none;
+  }
+
+  .bottom-span {
+    display: block;
+    text-align: center;
+    background-color: rgb(217, 245, 217);
+    border-radius: 5px;
+    padding: 5px;
+  }
+
+  .active .new-account .new-create p {
+    font-size: 12px;
+  }
+
+  .budget .up .left .p-sm {
+    font-size: 12px;
+  }
+
+  .analysis .charts .chart .span-26 {
+    font-size: 14px;
+  }
+
+  .visa-container {
+    width: 310px;
+  }
+}

@@ -1,0 +1,1511 @@
+html {
+  direction: rtl;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0px;
+}
+
+body {
+  font-family: "IBM Plex Sans Arabic", sans-serif;
+}
+
+.sidebar {
+  position: relative;
+}
+
+.bar {
+  width: 250px;
+  height: 100vh;
+  background-color: white;
+  color: black;
+  padding: 10px;
+  position: fixed;
+  top: 0px;
+  right: 0px;
+}
+
+.main-content {
+  background-color: aliceblue;
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  grid-template-areas:
+    "h h h h h h h h h h h h"
+    "acc acc acc acc inc inc inc inc exp exp exp exp"
+    "acc acc acc acc inc inc inc inc exp exp exp exp"
+    "act act act act t t t t t t t t"
+    "act act act act t t t t t t t t"
+    "act act act act t t t t t t t t"
+    "inv inv inv inv t t t t t t t t"
+    "inv inv inv inv t t t t t t t t"
+    "inv inv inv inv t t t t t t t t"
+    "inv inv inv inv t t t t t t t t"
+    "inv inv inv inv t t t t t t t t"
+    "b b b b an an an an pm pm pm pm"
+    "b b b b an an an an pm pm pm pm"
+    "b b b b an an an an pm pm pm pm"
+    "b b b b as as as as pm pm pm pm"
+    "b b b b as as as as pm pm pm pm"
+    "b b b b as as as as pm pm pm pm"
+    "b b b b as as as as pm pm pm pm"
+    "b b b b as as as as pm pm pm pm";
+  gap: 20px;
+  margin-right: 250px;
+  padding: 20px;
+}
+
+.card {
+  border-radius: 15px;
+}
+
+.header {
+  grid-area: h;
+  background-color: rgb(239, 242, 244);
+  padding: 5px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.account {
+  grid-area: acc;
+  background-color: white;
+  padding: 40px;
+}
+.income {
+  grid-area: inc;
+  background-color: white;
+  padding: 40px;
+}
+.expenses {
+  grid-area: exp;
+  background-color: white;
+  padding: 40px;
+}
+.active {
+  grid-area: act;
+  background-color: white;
+  padding: 30px;
+}
+
+.transactions {
+  grid-area: t;
+  background-color: white;
+  padding: 30px;
+}
+
+.invoices {
+  grid-area: inv;
+  background-color: white;
+  padding: 30px;
+}
+.budget {
+  grid-area: b;
+  background-color: white;
+  padding: 30px;
+}
+.analysis {
+  grid-area: an;
+  background-color: white;
+  padding: 30px;
+}
+.account-summary {
+  grid-area: as;
+  background-color: white;
+  padding: 30px;
+}
+
+.payment-methods {
+  grid-area: pm;
+  background-color: white;
+  padding: 30px;
+}
+
+/* sidebar */
+
+.sidebar .bar .slogan {
+  display: flex;
+  justify-content: start;
+  align-items: center;
+}
+
+.sidebar .bar .icon-box {
+  width: 55px;
+  height: 55px;
+  border-radius: 15px;
+  background-color: blue;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-left: 15px;
+}
+
+.sidebar .bar .icon-box img {
+  width: 35px;
+  width: 35px;
+}
+
+.sidebar .bar .slogan h1 {
+  font-size: 32px;
+}
+
+.sidebar .bar .main-page {
+  margin-top: 20px;
+  background-color: lightcyan;
+  padding: 10px;
+  border-radius: 15px;
+  cursor: pointer;
+  margin-right: 35px;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+.sidebar .bar .main-page h2 {
+  font-size: 18px;
+  font-weight: 400;
+  color: blue;
+}
+
+.sidebar .bar .main-page img {
+  width: 25px;
+  margin-left: 15px;
+}
+
+.sidebar .bar .dep {
+  background-color: white;
+}
+.sidebar .bar .dep:hover {
+  background-color: aliceblue;
+}
+
+.sidebar .bar .dep h2 {
+  font-weight: 400;
+  color: black;
+}
+
+.sidebar .bar h3 {
+  margin-top: 20px;
+  margin-right: 15px;
+  font-size: 16px;
+  font-weight: 400;
+}
+
+.sidebar .bar .quieckly {
+  margin-top: 20px;
+  cursor: pointer;
+  margin-right: 35px;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+.sidebar .bar .quieckly:hover {
+  background-color: aliceblue;
+  border-radius: 10px;
+}
+
+.sidebar .bar .quieckly .icon-boxes {
+  width: 45px;
+  height: 45px;
+  background-color: aliceblue;
+  margin-left: 15px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.sidebar .bar .quieckly .icon-boxes img {
+  width: 25px;
+  height: 25px;
+}
+
+.sidebar .bar .quieckly .icon-2 {
+  background-color: rgb(223, 241, 223);
+}
+.sidebar .bar .quieckly .icon-3 {
+  background-color: rgb(238, 225, 238);
+}
+.sidebar .bar .quieckly .icon-4 {
+  background-color: rgb(241, 219, 222);
+}
+
+/* main content */
+
+/* header */
+
+.header .slogan {
+  display: flex;
+  justify-content: start;
+  align-items: center;
+}
+
+.header .icon-box {
+  width: 55px;
+  height: 55px;
+  border-radius: 15px;
+  background-color: blue;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-left: 15px;
+}
+
+.header .icon-box img {
+  width: 35px;
+  width: 35px;
+}
+
+.header .slogan h1 {
+  font-size: 32px;
+}
+
+.header .slogan .span-1 {
+  margin-right: 30px;
+  color: green;
+  background-color: rgb(213, 235, 213);
+  padding: 5px;
+  border-radius: 10px;
+}
+
+.header .premium-account .icon-box {
+  width: 45px;
+  height: 45px;
+  border-radius: 10px;
+  background-color: aliceblue;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-left: 15px;
+}
+
+.header .premium-account {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header .premium-account .right-icons{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.header .premium-account .icon-box img {
+  width: 25px;
+  height: 25px;
+}
+
+.header .premium-account .bell {
+  position: relative;
+}
+
+.header .premium-account .bell .span-2 {
+  color: white;
+  background-color: red;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  text-align: center;
+  position: absolute;
+  top: 0px;
+  right: 0px;
+}
+
+.header .premium-account .quieckly {
+  background-color: white;
+  border-radius: 15px;
+  padding: 5px 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.header .premium-account .quieckly .icon-boxes img {
+  width: 45px;
+  height: 45px;
+  border-radius: 15px;
+}
+
+.header .premium-account .quieckly p {
+  font-weight: 600;
+}
+
+.header .premium-account .quieckly .text-2 {
+  font-size: 14px;
+  margin-left: 15px;
+  display: flex;
+  flex-direction: column;
+}
+
+.bottom-span{
+  display: none;
+}
+
+/* الرصيد الحالي */
+
+.account .span-3 {
+  font-size: 35px;
+  font-weight: 900;
+}
+
+.account .current-balance img {
+  width: 15px;
+}
+
+.account .current-balance .span-4 {
+  font-weight: 500;
+  color: green;
+}
+
+/* الدخل */
+
+.income .span-3 {
+  font-size: 35px;
+  font-weight: 900;
+}
+
+.income .current-balance img {
+  width: 15px;
+}
+
+.income .current-balance .span-4 {
+  font-weight: 500;
+  color: green;
+}
+
+/* المصروفات */
+
+.expenses .span-3 {
+  font-size: 35px;
+  font-weight: 900;
+}
+
+.expenses .current-balance img {
+  width: 15px;
+}
+
+.expenses .current-balance .span-5 {
+  font-weight: 500;
+  color: red;
+}
+
+/* الأنشطة الحديثة */
+
+.active h2 {
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.new-account {
+  margin-top: 15px;
+  background-color: aliceblue;
+  border-radius: 15px;
+  padding: 15px;
+  border-left: 4px solid blue;
+  position: relative;
+}
+
+.new-account .sub-1 {
+  display: flex;
+}
+
+.active .icon-5 {
+  width: 35px;
+  height: 35px;
+  background-color: rgb(184, 211, 234);
+  margin-left: 15px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.active .icon-5 img {
+  width: 18px;
+  height: 18px;
+}
+
+.active .new-account .new-create h3 {
+  font-size: 15px;
+}
+.active .new-account .new-create p {
+  font-size: 14px;
+}
+
+.active .new-account .p-1 {
+  font-size: 14px;
+  margin-top: 15px;
+  margin-right: 45px;
+}
+.active .new-account .span-6 {
+  font-size: 14px;
+  color: blue;
+  position: absolute;
+  top: 15px;
+  left: 15px;
+}
+
+.second {
+  margin-top: 15px;
+  background-color: rgb(223, 241, 223);
+  border-radius: 15px;
+  padding: 15px;
+  border-left: 4px solid green;
+}
+
+.second .icon-5 {
+  background-color: rgb(165, 201, 165);
+}
+
+.active .second .span-6 {
+  color: green;
+}
+
+.active .p-2 {
+  margin-top: 10px;
+  text-align: center;
+  color: slateblue;
+  cursor: pointer;
+}
+
+.active .p-2:hover {
+  color: blue;
+}
+
+/* المعاملات الأخيرة */
+
+.transactions {
+  position: relative;
+}
+
+.transactions h2 {
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.transactions .span-7 {
+  font-size: 14px;
+  color: gray;
+  cursor: pointer;
+  position: absolute;
+  top: 30px;
+  left: 30px;
+}
+
+.transactions .span-7:hover {
+  color: black;
+}
+
+.transactions table {
+  margin-top: 15px;
+  border-collapse: collapse;
+  width: 100%;
+}
+
+td {
+  padding: 12px 15px;
+  padding-right: 0px;
+}
+
+thead {
+  border-bottom: 1px solid gray;
+}
+
+/* first row */
+
+.transactions .subcell-1 p {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.transactions .subcell-1 span {
+  font-size: 12px;
+}
+
+.transactions .cell-1 {
+  display: flex;
+}
+
+.transactions .icon-6 img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  margin-left: 10px;
+}
+
+.transactions .cell-2 {
+  background-color: rgb(212, 239, 212);
+  border-radius: 10px;
+  padding: 3px 10px 3px 10px;
+  width: fit-content;
+  display: flex;
+}
+
+.transactions .cell-2 img {
+  width: 15px;
+}
+
+.transactions .cell-2 span {
+  font-size: 12px;
+  font-weight: 500;
+  color: green;
+}
+
+.transactions .span-8 {
+  font-size: 12px;
+  font-weight: 500;
+  color: green;
+  background-color: rgb(212, 239, 212);
+  border-radius: 10px;
+  padding: 3px 10px 3px 10px;
+}
+
+.transactions .span-9 {
+  font-weight: 500;
+  color: green;
+}
+
+/* second row */
+
+.transactions .icon-7 {
+  width: 40px;
+  height: 40px;
+  background-color: rgb(239, 225, 198);
+  border-radius: 50%;
+  margin-left: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  object-fit: cover;
+}
+
+.transactions .icon-7 img {
+  width: 30px;
+  height: 30px;
+}
+
+.transactions .sr {
+  background-color: rgb(239, 225, 198);
+}
+
+.transactions .sr span {
+  color: orange;
+}
+
+.transactions .span-10 {
+  font-weight: 500;
+  color: black;
+}
+
+/* third row */
+
+.transactions .icon-8 {
+  width: 40px;
+  height: 40px;
+  background-color: rgb(217, 234, 244);
+  border-radius: 50%;
+  margin-left: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  object-fit: cover;
+}
+
+.transactions .icon-8 img {
+  width: 30px;
+  height: 30px;
+}
+
+.transactions .thr {
+  background-color: rgb(217, 234, 244);
+}
+
+.transactions .thr span {
+  color: blue;
+}
+
+.transactions .span-11 {
+  font-weight: 500;
+  color: black;
+}
+
+/* fourth row */
+
+.transactions .icon-9 img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  margin-left: 10px;
+}
+
+.transactions .fr {
+  background-color: rgb(236, 224, 248);
+}
+
+.transactions .fr {
+  color: blueviolet;
+}
+
+.transactions .span-12 {
+  font-weight: 500;
+  color: black;
+}
+
+/* fifth row */
+
+.transactions .icon-10 img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  margin-left: 10px;
+}
+
+.transactions .span-13 {
+  font-weight: 500;
+  color: green;
+}
+
+/* sixth row */
+
+.transactions .icon-11 {
+  width: 40px;
+  height: 40px;
+  background-color: rgb(240, 220, 223);
+  border-radius: 50%;
+  margin-left: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  object-fit: cover;
+}
+
+.transactions .icon-11 img {
+  width: 30px;
+  height: 30px;
+}
+
+.transactions .sir {
+  background-color: rgb(240, 220, 223);
+}
+
+.transactions .sir span {
+  color: rgb(120, 65, 74);
+}
+
+.transactions .span-14 {
+  font-size: 12px;
+  font-weight: 500;
+  color: rgb(142, 100, 107);
+  background-color: rgb(243, 243, 216);
+  border-radius: 10px;
+  padding: 3px 10px 3px 10px;
+}
+
+.transactions .span-15 {
+  font-weight: 500;
+  color: black;
+}
+
+/* seventh row */
+
+.transactions .icon-12 {
+  width: 40px;
+  height: 40px;
+  background-color: rgb(202, 226, 241);
+  border-radius: 50%;
+  margin-left: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  object-fit: cover;
+}
+
+.transactions .icon-12 img {
+  width: 30px;
+  height: 30px;
+}
+
+.transactions .sevr {
+  background-color: rgb(202, 226, 241);
+}
+
+.transactions .sevr span {
+  color: blue;
+}
+.transactions .span-16 {
+  font-weight: 500;
+  color: black;
+}
+
+/* eighth row */
+
+.transactions .icon-13 {
+  width: 40px;
+  height: 40px;
+  background-color: rgb(154, 226, 226);
+  border-radius: 50%;
+  margin-left: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  object-fit: cover;
+}
+
+.transactions .icon-13 img {
+  width: 30px;
+  height: 30px;
+}
+
+.transactions .eigr {
+  background-color: rgb(154, 226, 226);
+}
+
+.transactions .eigr span {
+  color: rgb(18, 86, 63);
+}
+.transactions .span-17 {
+  font-weight: 500;
+  color: black;
+}
+
+/* ninth row */
+
+.transactions .icon-14 {
+  width: 40px;
+  height: 40px;
+  background-color: rgb(210, 237, 210);
+  border-radius: 50%;
+  margin-left: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  object-fit: cover;
+}
+
+.transactions .icon-14 img {
+  width: 30px;
+  height: 30px;
+}
+
+.transactions .nr {
+  background-color: rgb(210, 237, 210);
+}
+
+.transactions .nr span {
+  color: green;
+}
+.transactions .span-18 {
+  font-weight: 500;
+  color: black;
+}
+
+/* لفواتير الشهرية */
+
+.invoices {
+  position: relative;
+}
+
+.invoices h2 {
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.invoices .span-19 {
+  font-size: 14px;
+  color: gray;
+  cursor: pointer;
+  position: absolute;
+  top: 30px;
+  left: 15px;
+}
+
+.invoices .span-19:hover {
+  color: black;
+}
+
+.invoices .p-3 {
+  text-align: center;
+  font-size: 28px;
+  font-weight: 800;
+}
+
+.invoices .p-4 {
+  font-size: 14px;
+  text-align: center;
+}
+
+.invoices .total {
+  margin-top: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.invoices .invoice {
+  background-color: rgb(240, 244, 246);
+  border-radius: 15px;
+  padding: 15px;
+  width: calc(50% - 10px);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.invoices .icon-15 {
+  width: 35px;
+  height: 35px;
+  background-color: rgb(179, 218, 243);
+  border-radius: 5px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  object-fit: cover;
+}
+
+.invoices .icon-15 img {
+  width: 20px;
+  height: 20px;
+}
+
+.invoices .p-5 {
+  font-weight: 600;
+}
+
+.invoices .p-6 {
+  font-size: 14px;
+  color: red;
+}
+
+.invoices .icon-color2 {
+  background-color: rgb(248, 248, 218);
+}
+
+.invoices .icon-color3 {
+  background-color: rgb(225, 245, 225);
+}
+
+.invoices .p-7 {
+  font-size: 14px;
+  color: green;
+}
+
+.invoices .icon-color4 {
+  background-color: rgb(246, 231, 233);
+}
+
+.invoices .p-8 {
+  font-size: 14px;
+  color: black;
+}
+
+/* نظرة عامة على الميزانية */
+
+.budget {
+  position: relative;
+}
+
+.budget h2 {
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.budget .span-21 {
+  font-size: 14px;
+  color: gray;
+  cursor: pointer;
+  position: absolute;
+  top: 30px;
+  left: 15px;
+}
+
+.budget .span-21:hover {
+  color: black;
+}
+
+.budget .total-budget {
+  margin-top: 10px;
+  padding: 10px;
+  background-color: rgb(214, 240, 250);
+  border-radius: 15px;
+}
+
+.budget .total-budget .upper-sector {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.budget .total-budget .right p {
+  font-size: 16px;
+  color: blue;
+}
+
+.budget .total-budget .right span {
+  font-size: 25px;
+  font-weight: 600;
+}
+
+.budget .total-budget .left span {
+  font-size: 18px;
+  font-weight: 600;
+  color: green;
+}
+
+.budget .total-budget .power-bar .power-header {
+  font-size: 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.budget .total-budget .power-track {
+  width: 100%;
+  height: 7px;
+  background-color: lightgrey;
+  border-radius: 5px;
+}
+
+.budget .total-budget .power-fill {
+  height: 100%;
+  background-color: blue;
+  border-radius: 5px;
+}
+
+.budget .sector-1 {
+  margin-top: 25px;
+  padding: 10px;
+  background-color: rgb(244, 244, 244);
+  border-radius: 15px;
+}
+
+.budget .sector-1:hover {
+  background-color: rgb(231, 227, 227);
+  border-radius: 15px;
+}
+
+.budget .sector-1 .up {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.budget .up .right {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.budget .up .icon-box5 {
+  width: 35px;
+  height: 35px;
+  background-color: rgb(248, 233, 205);
+  border-radius: 5px;
+  margin-left: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.budget .up .icon-box5 img {
+  width: 25px;
+  height: 25px;
+}
+
+.budget .up .icon-box5 .text-3 {
+  display: flex;
+  flex-direction: column;
+}
+
+.budget .up .icon-box5 .span-22 {
+  font-weight: 500;
+}
+
+.budget .up .icon-box5 .text-3 p {
+  font-size: 14px;
+}
+
+.budget .up .left span {
+  font-weight: 500;
+}
+
+.budget .up .left p {
+  background-color: rgb(224, 247, 224);
+  padding: 0px 5px;
+  border-radius: 10px;
+  color: green;
+}
+
+.power-1 {
+  width: 100%;
+  height: 7px;
+  background-color: lightgrey;
+  border-radius: 5px;
+}
+
+.power-fill-1 {
+  height: 100%;
+  background-color: orange;
+}
+
+.budget .up .red {
+  background-color: rgb(248, 198, 198);
+}
+
+.budget .up .left .red-1 {
+  background-color: rgb(248, 198, 198);
+  color: red;
+}
+
+.red1 {
+  background-color: red;
+}
+.budget .up .pink {
+  background-color: rgb(243, 216, 220);
+}
+
+.budget .up .left .yellow {
+  background-color: rgb(243, 243, 197);
+  color: rgb(95, 95, 7);
+}
+
+.pink {
+  background-color: pink;
+}
+.budget .up .green {
+  background-color: rgb(185, 237, 185);
+}
+
+.green {
+  background-color: green;
+}
+
+/* الدخل مقابل المصروفات */
+
+.analysis {
+  position: relative;
+}
+
+.analysis h2 {
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.analysis .span-23 {
+  font-size: 14px;
+  color: gray;
+  cursor: pointer;
+  position: absolute;
+  top: 30px;
+  left: 15px;
+}
+
+.analysis .span-23:hover {
+  color: black;
+}
+
+.analysis .color-boxes {
+  margin-top: 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+}
+
+.analysis .color-box1 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.analysis .color-box1 .green {
+  width: 15px;
+  height: 15px;
+  background-color: green;
+  margin-left: 10px;
+}
+
+.analysis .color-box1 .span-24 {
+  font-size: 15px;
+}
+.analysis .color-box2 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.analysis .color-box2 .red {
+  width: 15px;
+  height: 15px;
+  background-color: red;
+  margin-left: 10px;
+}
+
+.analysis .color-box2 .span-25 {
+  font-size: 15px;
+}
+
+.analysis .charts {
+  margin-top: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+.analysis .charts .chart {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.analysis .charts .chart .bars {
+  width: 45px;
+  height: 100px;
+  margin-bottom: 15px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  gap: 5px;
+}
+
+.analysis .charts .chart .bars .bar-1 {
+  width: 20px;
+  height: 100%;
+  background-color: green;
+}
+
+.analysis .charts .chart .bars .bar-1:hover {
+  opacity: 0.5;
+}
+
+.analysis .charts .chart .bars .bar-2 {
+  width: 20px;
+  height: 50%;
+  background-color: red;
+}
+
+.analysis .charts .chart .bars .bar-2:hover {
+  opacity: 0.5;
+}
+
+/* ملخص الحساب */
+
+.account-summary {
+  position: relative;
+}
+
+.account-summary h2 {
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.account-summary .span-27 {
+  font-size: 14px;
+  color: gray;
+  cursor: pointer;
+  position: absolute;
+  top: 30px;
+  left: 15px;
+}
+
+.account-summary .span-27:hover {
+  color: black;
+}
+
+.account-summary .item {
+  margin-top: 20px;
+  padding: 15px;
+  border-radius: 15px;
+  background-color: rgb(239, 235, 235);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.account-summary .item .right {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.account-summary .item .icon-box6 {
+  width: 35px;
+  height: 35px;
+  background-color: rgb(206, 232, 248);
+  border-radius: 5px;
+  margin-left: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.account-summary .item .icon-box6 img {
+  width: 25px;
+  height: 25px;
+}
+
+.account-summary .item .right .text-4 {
+  display: flex;
+  flex-direction: column;
+}
+
+.account-summary .item .right .text-4 .span-28 {
+  font-weight: 700;
+}
+
+.account-summary .item .right .text-4 p {
+  font-size: 12px;
+}
+
+.account-summary .item .left span {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.account-summary .item .right .green {
+  background-color: rgb(208, 234, 208);
+}
+
+.account-summary .item .right .violet {
+  background-color: rgb(211, 176, 211);
+}
+
+.account-summary .item .left .span-29 {
+  color: red;
+}
+
+/* وسائل الدفع */
+
+.payment-methods {
+  position: relative;
+}
+
+.payment-methods h2 {
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.payment-methods .span-30 {
+  font-size: 14px;
+  color: gray;
+  cursor: pointer;
+  position: absolute;
+  top: 30px;
+  left: 15px;
+}
+
+.payment-methods .span-30:hover {
+  color: black;
+}
+
+.visa-container {
+  width: 340px;
+  height: 210px;
+  perspective: 1000px;
+  cursor: pointer;
+}
+
+.visa {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  transform-style: preserve-3d;
+  transition: transform 0.5s ease;
+}
+
+.visa-container:hover .visa {
+  transform: rotateY(180deg);
+}
+
+.front,
+.back {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0px;
+  left: 0px;
+  backface-visibility: hidden;
+  overflow: hidden;
+}
+
+.visa .front {
+  margin-top: 15px;
+  background-color: darkblue;
+  border-radius: 15px;
+  padding: 15px;
+  position: relative;
+}
+
+.visa .front .top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.outer-box {
+  width: 40px;
+  height: 30px;
+  background-color: rgb(166, 166, 224);
+  border: 1px solid rgba(123, 123, 208, 0.986);
+  border-radius: 5px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.inner-box {
+  width: 20px;
+  height: 15px;
+  background-color: rgba(123, 123, 208, 0.986);
+  border: 1px solid rgba(123, 123, 208, 0.986);
+  border-radius: 5px;
+}
+
+.visa .front .top .left img {
+  width: 40px;
+}
+
+.visa .front .span-31 {
+  font-weight: 600;
+  color: white;
+  background-color: rgba(123, 123, 208, 0.986);
+  opacity: 0.75;
+  padding: 1px 5px;
+  border-radius: 40px;
+  position: absolute;
+  top: 3px;
+  left: 3px;
+}
+
+.visa .middle {
+  margin-top: 20px;
+}
+
+.visa .middle .span-32 {
+  color: white;
+  font-size: 20px;
+  font-weight: 800;
+}
+
+.visa .bottom {
+  margin-top: 15px;
+  padding-bottom: 20px;
+  display: flex;
+  justify-content: space-between;
+  text-align: center;
+}
+
+.visa .bottom .right .span-33 {
+  font-size: 14px;
+  color: white;
+}
+
+.visa .bottom .right p {
+  font-size: 14px;
+  font-weight: 600;
+  color: white;
+}
+
+.visa .bottom .left p {
+  color: white;
+}
+
+.visa .bottom .left .span-34 {
+  color: white;
+  font-weight: 600;
+}
+
+.visa .back {
+  background-color: black;
+  margin-top: 15px;
+  border-radius: 15px;
+  padding: 15px;
+  transform: rotateY(180deg);
+}
+
+.visa .back .top .rectangle {
+  width: 100%;
+  height: 30px;
+  background: linear-gradient(135deg, #000000, #808080);
+}
+
+.visa .back .middle p {
+  color: whitesmoke;
+  font-size: 12px;
+}
+.visa .back .middle .rect-box {
+  width: 100%;
+  height: 30px;
+  background-color: white;
+  margin-top: 5px;
+  padding: 10px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.visa .back .middle .rect-box .rect {
+  width: 100%;
+  height: 15px;
+  margin-top: 5px;
+  margin-bottom: 5px;
+  background: linear-gradient(135deg, white, gray);
+  text-align: left;
+}
+
+.visa .back .bottom {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-end;
+}
+
+.visa .back .bottom .span-36 {
+  color: white;
+  margin-left: 20px;
+}
+
+.visa .back .bottom .box {
+  width: 50px;
+  height: 40px;
+  background-color: white;
+  border-radius: 10px;
+  font-weight: 700;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.visa .red-visa {
+  background-color: rgb(222, 5, 5);
+}
+
+.red-box1 {
+  background-color: rgb(252, 140, 140);
+  border: 1px solid rgb(252, 140, 140);
+}
+
+.red-box2 {
+  background-color: rgb(251, 123, 123);
+  border: 1px solid rgb(251, 123, 123);
+}
+
+.visa .blue-visa {
+  background-color: rgb(21, 21, 177);
+}
+
+.span-37 {
+  color: lightgreen;
+}
+
+.visa .back .bottom .span-38 {
+  color: white;
+  margin-left: 25px;
+}
